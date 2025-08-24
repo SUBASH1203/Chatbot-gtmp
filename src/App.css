@@ -1,17 +1,240 @@
-.App {
+body {
+  font-family: 'Inter', Arial, sans-serif;
+  background: #fff;
+  margin: 0;
+  color: #222;
+}
+.main-header nav {
+  display: flex;
+  justify-content: flex-end;
+  gap: 2rem;
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  color: #222;
+}
+.main-container main {
   text-align: center;
+  margin-top: 2rem;
+}
+.main-container h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+.subtitle {
+  font-size: 1.1rem;
+  color: #444;
+}
+.options {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+.option {
+  background: #fafafa;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  padding: 2rem;
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.option .icon {
+  font-size: 2.5rem;
+  color: #00bcd4;
+  margin-bottom: 1rem;
+}
+.option h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+.option p {
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+}
+.option button {
+  background: #00bcd4;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+.option button:hover {
+  background: #0097a7;
+}
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  font-size: 0.95rem;
+  background: #fff;
+  border-top: 1px solid #eee;
+  margin-top: 3rem;
+}
+.footer-left span {
+  margin-right: 1.5rem;
+  color: #888;
+}
+.footer-right {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+.footer-right a {
+  color: #00bcd4;
+  text-decoration: none;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.social a {
+  margin-left: 0.5rem;
+  font-size: 1.1rem;
+  color: #222;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* GuidedOnboarding styles */
+.guided-onboarding {
+  max-width: 400px;
+  margin: 2rem auto;
+  background: #f7fafd;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
 }
+.guided-onboarding h2 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+.guided-onboarding p {
+  margin-bottom: 1rem;
+}
+.guided-onboarding textarea {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 0.5rem;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+.guided-onboarding button {
+  background: #00bcd4;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+.guided-onboarding button:hover {
+  background: #0097a7;
+}
+.guided-summary {
+  max-width: 400px;
+  margin: 2rem auto;
+  background: #f7fafd;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  padding: 2rem;
+  text-align: left;
+}
+.guided-summary h2 {
+  margin-bottom: 1rem;
+}
+.guided-summary ul {
+  padding-left: 1.2rem;
+  margin-bottom: 1rem;
+}
+.guided-summary button {
+  background: #00bcd4;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+.guided-summary button:hover {
+  background: #0097a7;
+}
+
+/* ConversationalOnboarding styles */
+.conversational-onboarding {
+  max-width: 400px;
+  margin: 2rem auto;
+  background: #f7fafd;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+}
+.chat-window {
+  min-height: 180px;
+  max-height: 220px;
+  overflow-y: auto;
+  margin-bottom: 1rem;
+  background: #fff;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  padding: 1rem;
+}
+.bot-msg {
+  background: #e3f7fa;
+  color: #222;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+  align-self: flex-start;
+  max-width: 80%;
+}
+.user-msg {
+  background: #00bcd4;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+  align-self: flex-end;
+  max-width: 80%;
+}
+.chat-input {
+  display: flex;
+  gap: 0.5rem;
+}
+.chat-input input {
+  flex: 1;
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+.chat-input button {
+  background: #00bcd4;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+.chat-input button:hover {
+  background: #0097a7;
+}
+
 
 .App-header {
   background-color: #282c34;
